@@ -21,6 +21,14 @@ public class Staff extends Person {
     public void work() {
         System.out.println(fullName + " is working in " + workArea);
     }
+    @Override
+    public void info() {
+        System.out.println("Staff: " + fullName);
+    }
+    @Override
+    public void performRole() {
+        System.out.println(fullName + " performs staff duties");
+    }
 
     void internalReport() {
         System.out.println("Internal report from staff: " + fullName);

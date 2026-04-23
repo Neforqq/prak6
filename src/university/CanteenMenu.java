@@ -33,6 +33,14 @@ public class CanteenMenu extends Service {
     public void execute() {
         System.out.println("Canteen service is working");
     }
+    @Override
+    public void start() {
+        System.out.println("Canteen started");
+    }
+    @Override
+    public void stop() {
+        System.out.println("Canteen stopped");
+    }
 
     @Override
     public String toString() {

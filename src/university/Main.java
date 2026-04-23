@@ -71,6 +71,18 @@ public class Main {
         Person.printInfo();
         Room.printInfo();
         Service.printInfo();
+
+        System.out.println("\n=== POLYMORPHISM ===");
+
+
+        Person p = new Student("Test Student", 1, 1, "IT", "T1", "денна");
+        p.work();
+
+        Room r = new Classroom(999, 20, "Lab", "PC", 0);
+        r.use();
+
+        Service srv = new Library("Test Library", 10);
+        srv.execute();
     }
 
 }

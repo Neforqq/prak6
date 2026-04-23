@@ -29,6 +29,14 @@ public class Library extends Service {
     public void execute() {
         System.out.println("Library service is working");
     }
+    @Override
+    public void start() {
+        System.out.println("Library started");
+    }
+    @Override
+    public void stop() {
+        System.out.println("Library stopped");
+    }
 
     @Override
     public String toString() {

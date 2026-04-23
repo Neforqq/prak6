@@ -17,7 +17,14 @@ public class Dormitory extends Room {
     public void use() {
         System.out.println("Dormitory room " + number + " is used for living");
     }
-
+    @Override
+    public void occupy() {
+        System.out.println("Dormitory " + number + " occupied");
+    }
+    @Override
+    public void free() {
+        System.out.println("Dormitory " + number + " free");
+    }
     public void settle() {
         System.out.println("Settling into room " + number);
     }

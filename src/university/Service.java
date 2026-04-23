@@ -13,4 +13,6 @@ public abstract class Service {
     }
 
     public abstract void execute();
+    public abstract void start();
+    public abstract void stop();
 }

@@ -34,10 +34,18 @@ public class Student extends Person {
     public void study() {
         System.out.println(fullName + " is studying");
     }
-        @Override
-        public void work() {
+    @Override
+    public void work() {
             System.out.println(fullName + " is studying (student work)");
         }
+    @Override
+    public void info() {
+        System.out.println("Student: " + fullName);
+    }
+    @Override
+    public void performRole() {
+        System.out.println(fullName + " performs student role");
+    }
             @Override
     public String toString() {
         return "Student: " + fullName +

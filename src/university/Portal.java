@@ -33,6 +33,14 @@ public class Portal extends Service {
     public void execute() {
         System.out.println("Portal service is working");
     }
+    @Override
+    public void start() {
+        System.out.println("Portal started");
+    }
+    @Override
+    public void stop() {
+        System.out.println("Portal stopped");
+    }
 
     @Override
     public String toString() {

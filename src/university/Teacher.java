@@ -27,6 +27,14 @@ public class Teacher extends Person {
         System.out.println(fullName + " is working as teacher");
     }
     @Override
+    public void info() {
+        System.out.println("Teacher: " + fullName);
+    }
+    @Override
+    public void performRole() {
+        System.out.println(fullName + " performs teaching role");
+    }
+    @Override
     public String toString() {
         return "Teacher: " + fullName + ", dept=" + department;
     }

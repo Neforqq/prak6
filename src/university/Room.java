@@ -9,18 +9,11 @@ public abstract class Room {
         this.number = number;
         this.capacity = capacity;
     }
-
-    public void occupy() {
-        System.out.println("Room " + number + " is occupied");
-    }
-
-    public void free() {
-        System.out.println("Room " + number + " is free");
-    }
-
    public static void printInfo() {
         System.out.println("Room.printInfo()");
     }
 
     public abstract void use();
+    public abstract void occupy();
+    public abstract void free();
 }

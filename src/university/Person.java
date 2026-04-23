@@ -10,13 +10,11 @@ public abstract class Person {
         this.schedule = schedule;
     }
 
-    public void info() {
-        System.out.println("Person: " + fullName);
-    }
-
     public static void printInfo() {
         System.out.println("Person.printInfo()");
     }
 
-    public abstract void work(); 
+    public abstract void work();
+    public abstract void info();
+    public abstract void performRole();
 }
